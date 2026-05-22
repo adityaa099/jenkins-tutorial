@@ -3,6 +3,7 @@ pipeline{
         docker{
             image 'node:16-alpine'
         }
+    }
         stages{
             stage('Test'){
                 steps{
@@ -11,4 +12,3 @@ pipeline{
             }
         }
     }
-}
